@@ -1,7 +1,7 @@
 {
   "name": "diagram-design",
   "description": "Diagram Design with official CNCF and technology logos, offline SVG/HTML output, and the upstream diagram workflows.",
-  "version": "2.6.184",
+  "version": "2.6.185",
   "author": {
     "name": "Cathryn Lavery",
     "url": "https://github.com/cathrynlavery"
