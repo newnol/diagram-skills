@@ -1,0 +1,6 @@
+[submodule "diagram-design"]
+	path = upstream/diagram-design
+	url = https://github.com/cathrynlavery/diagram-design.git
+[submodule "cncf-artwork"]
+	path = upstream/cncf-artwork
+	url = https://github.com/cncf/artwork.git
