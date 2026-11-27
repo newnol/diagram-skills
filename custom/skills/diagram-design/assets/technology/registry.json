@@ -1,0 +1,170 @@
+{
+  "tetragon": {
+    "file": "tetragon.png",
+    "source": "https://github.com/cilium/tetragon/blob/main/docs/static/favicons/favicon-256.png",
+    "aliases": [
+      "cilium tetragon"
+    ],
+    "sha256": "b547851e030f4707358327b1ff76133964c4397869075e9d6f9b82ae271be53d"
+  },
+  "mitre attack": {
+    "file": "mitre-attack.svg",
+    "source": "https://github.com/mitre-attack/attack-website/blob/master/attack-theme/static/images/MITRE_ATTACK_logo_Lockup-black.svg",
+    "aliases": [
+      "mitre att&ck",
+      "mitre att&ck®",
+      "att&ck",
+      "att&ck®"
+    ],
+    "sha256": "15628c5dcc30a4d03a3179c8453008e643984ac4c70a24f369078605fbc96749",
+    "min_width": 73,
+    "preserve_original": true
+  },
+  "grafana": {
+    "file": "grafana.svg",
+    "source": "https://github.com/grafana/grafana/blob/main/public/img/grafana_icon.svg",
+    "aliases": [
+      "grafana oss"
+    ],
+    "sha256": "50806d5a65779e79f746398570e0fc322d5de55e19f0be87a275963f0947bb5e"
+  },
+  "grafana loki": {
+    "file": "loki.png",
+    "source": "https://github.com/grafana/loki/blob/main/docs/sources/logo.png",
+    "aliases": [
+      "loki"
+    ],
+    "sha256": "25b32c48e36280b96f8b7ca4878e58404fb5ba5077ae19e78ba7e8fd498911ac"
+  },
+  "grafana alloy": {
+    "file": "alloy.svg",
+    "source": "https://github.com/grafana/alloy/blob/main/internal/web/ui/src/images/logo.svg",
+    "aliases": [
+      "alloy"
+    ],
+    "sha256": "efd9615e475a106fa2510cfce25fe2ad183e0661ea450a6d90a566fcabe276d2"
+  },
+  "vector": {
+    "file": "vector.svg",
+    "source": "https://github.com/vectordotdev/vector/blob/master/website/static/img/logos/vector.svg",
+    "aliases": [
+      "vector collector",
+      "vector.dev"
+    ],
+    "sha256": "829317de2532d2794add8c5ed608be796305ca881b91544fd0cb13e81e0edfba"
+  },
+  "amazon ec2": {
+    "file": "aws-ec2.svg",
+    "source": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip",
+    "aliases": [
+      "aws ec2",
+      "ec2"
+    ],
+    "sha256": "5a7a0cef7a9f44ccdd544564ce9076abec3024090be0d6454504c49d149ce9ec",
+    "archive_entry": "Architecture-Service-Icons_07312026/Arch_Compute/64/Arch_Amazon-EC2_64.svg"
+  },
+  "amazon s3": {
+    "file": "aws-s3.svg",
+    "source": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip",
+    "aliases": [
+      "aws s3",
+      "s3"
+    ],
+    "sha256": "b92c5101cc6565dd12df37655802279f8fba0c719279f62f93106d26750b36c6",
+    "archive_entry": "Architecture-Service-Icons_07312026/Arch_Storage/64/Arch_Amazon-Simple-Storage-Service_64.svg"
+  },
+  "amazon eks": {
+    "file": "aws-eks.svg",
+    "source": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip",
+    "aliases": [
+      "aws eks",
+      "eks"
+    ],
+    "sha256": "abda372bab3e7e0e873edf2b078972625b2cff255d8626fbf955546e71bdf9cb",
+    "archive_entry": "Architecture-Service-Icons_07312026/Arch_Containers/64/Arch_Amazon-Elastic-Kubernetes-Service_64.svg"
+  },
+  "aws lambda": {
+    "file": "aws-lambda.svg",
+    "source": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip",
+    "aliases": [
+      "lambda"
+    ],
+    "sha256": "5818c80cd8e7d08891a2492c7694f472ca914fb3a99d9ef8e597db0b37ad7f13",
+    "archive_entry": "Architecture-Service-Icons_07312026/Arch_Compute/64/Arch_AWS-Lambda_64.svg"
+  },
+  "aws iam": {
+    "file": "aws-iam.svg",
+    "source": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip",
+    "aliases": [
+      "iam"
+    ],
+    "sha256": "3135793557c065d0481a3985ccc0574b36278d56a2e2c5d59107d0d28f51b827",
+    "archive_entry": "Architecture-Service-Icons_07312026/Arch_Security-Identity/64/Arch_AWS-Identity-and-Access-Management_64.svg"
+  },
+  "aws cloudtrail": {
+    "file": "aws-cloudtrail.svg",
+    "source": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip",
+    "aliases": [
+      "cloudtrail"
+    ],
+    "sha256": "3c033073892a1a8d0fdc4fccfafa17c03939353f047ed596b08bf63e6521a9db",
+    "archive_entry": "Architecture-Service-Icons_07312026/Arch_Management-Tools/64/Arch_AWS-CloudTrail_64.svg"
+  },
+  "amazon cloudwatch": {
+    "file": "aws-cloudwatch.svg",
+    "source": "https://d1.awsstatic.com/onedam/marketing-channels/website/public/shared/architecture-icon-release/Icon-package_07312026.5846e92413caa21490223536cc97f1269e44fa92.zip",
+    "aliases": [
+      "aws cloudwatch",
+      "cloudwatch"
+    ],
+    "sha256": "a84b5b88172ab39170eaa6154345332d755758a37cda6a5580981cf679e01c0b",
+    "archive_entry": "Architecture-Service-Icons_07312026/Arch_Management-Tools/64/Arch_Amazon-CloudWatch_64.svg"
+  },
+  "google compute engine": {
+    "file": "gcp-compute-engine.svg",
+    "source": "https://services.google.com/fh/files/misc/core-products-icons.zip",
+    "aliases": [
+      "compute engine",
+      "gce"
+    ],
+    "sha256": "5cf9e57e4f99e125e45f9db269f3d5d1fa0dfd187aebfe00f3f97b9caf488af2",
+    "archive_entry": "Unique Icons/Compute Engine/SVG/ComputeEngine-512-color-rgb.svg"
+  },
+  "google cloud storage": {
+    "file": "gcp-cloud-storage.svg",
+    "source": "https://services.google.com/fh/files/misc/core-products-icons.zip",
+    "aliases": [
+      "gcs"
+    ],
+    "sha256": "df42fc4b652cb133a4150bea7988aa965651d2c52fdfd141b6e8a359552eec8e",
+    "archive_entry": "Unique Icons/Cloud Storage/SVG/Cloud_Storage-512-color.svg"
+  },
+  "google bigquery": {
+    "file": "gcp-bigquery.svg",
+    "source": "https://services.google.com/fh/files/misc/core-products-icons.zip",
+    "aliases": [
+      "bigquery"
+    ],
+    "sha256": "6c088a2a7afbfcab01918c959aad90d76835093cfc2ec8314bf7ba25b85aaae8",
+    "archive_entry": "Unique Icons/BigQuery/SVG/BigQuery-512-color.svg"
+  },
+  "google cloud run": {
+    "file": "gcp-cloud-run.svg",
+    "source": "https://services.google.com/fh/files/misc/core-products-icons.zip",
+    "aliases": [
+      "cloud run"
+    ],
+    "sha256": "42a910e5d9f5a8685227f91623bf50c8c9259c556a41eb9a97157fd1e78b0cea",
+    "archive_entry": "Unique Icons/Cloud Run/SVG/CloudRun-512-color-rgb.svg"
+  },
+  "google kubernetes engine": {
+    "file": "gcp-gke.svg",
+    "source": "https://services.google.com/fh/files/misc/core-products-icons.zip",
+    "aliases": [
+      "gke",
+      "google gke"
+    ],
+    "sha256": "6a33654c499bc4c38012661875a1a8c1bf2cdf01be8fdcc90d1c6504657878ec",
+    "archive_entry": "Unique Icons/GKE/SVG/GKE-512-color.svg"
+  }
+}

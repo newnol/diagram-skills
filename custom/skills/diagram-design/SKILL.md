@@ -261,11 +261,11 @@ Don't use 3 identical generic cards. Vary the treatment: column widths such as `
 
 ---
 
-### Default CNCF project icons
+### Technology logos by default
 
-For every generated diagram, check the visible project nodes and project headers against [the CNCF icon index](references/cncf-icons.md) before choosing their visual treatments. Use the matching official color logo on each eligible node by default, even when the user does not mention icons. Preserve short text labels. Match the project identity (for example, “Flux” inside “Flux reconciler”); do not substitute a parent project or insert icons into prose. Use generic pictograms for unmatched projects and infrastructure roles. Honor explicit user styling or removal requests.
+For every named technology in a diagram node or section header, follow [Technology icons](references/technology-icons.md). Check packaged CNCF and vendor assets first. If no match exists, look for the exact logo from official sources and then vetted icon libraries. Keep short text labels and preserve logo colors and proportions. Generic pictograms are the last resort for named technologies and remain suitable for roles and actions.
 
-Reserve a square SVG `<rect data-cncf-project="flux" …/>` where each matched logo belongs. Run the packaged icon renderer before geometry checks, preview, or export. Verify that each matched slot became a logo and that no slot remains. If execution is unavailable, embed the matching packaged SVG directly using the reference procedure.
+Reserve an SVG `<rect data-technology="flux" …/>` slot for each resolved logo and run the packaged renderer before checks and export. For unmatched nodes, identify any named technology that fell back to a generic symbol in the handoff. Honor explicit user styling or removal requests.
 
 ## 9. Pre-Output Checklist (Taste Gate)
 

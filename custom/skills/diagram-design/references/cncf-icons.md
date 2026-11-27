@@ -12,7 +12,7 @@ At the logo position, write a self-closing SVG slot with its project key and squ
 
 Run `python3 "<skill-root>/scripts/embed_cncf_icons.py" <diagram.html>` before preview or export. It fills all slots, emits inline vector geometry for compatible artwork, and embeds complex assets as self-contained SVG images. Aliases such as K8s, FluxCD, Argo CD, OPA, and OTel are accepted. Verify that each matched project node shows its logo and that the final file has no remaining `data-cncf-project` slots. If the executor is unavailable, use the exact packaged asset from the table and embed it as an SVG image with `href="data:image/svg+xml;base64,…"` and `preserveAspectRatio="xMidYMid meet"`.
 
-Use a neutral pictogram with the project name when no exact asset matches. Tetragon, Grafana, Loki, and Alloy have no logo in this bundle.
+For projects absent from CNCF Artwork, follow [Technology icons](technology-icons.md) to resolve the exact logo from other sources.
 
 Follow the [Linux Foundation trademark usage guidelines](https://www.linuxfoundation.org/trademark-usage/) and the [CNCF brand guidelines](https://www.cncf.io/brand-guidelines/). The [upstream notice](../assets/cncf/LICENSE.md) travels with the assets. Use logos to identify the projects and avoid implying sponsorship or endorsement.
 
