@@ -1,0 +1,12 @@
+{
+  "name": "diagram-skills",
+  "owner": {
+    "name": "newnol"
+  },
+  "plugins": [
+    {
+      "name": "diagram-design",
+      "source": "./"
+    }
+  ]
+}

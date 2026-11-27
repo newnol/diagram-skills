@@ -1,22 +1,32 @@
 # Diagram Skills
 
-A customized Diagram Design skill for cloud-native diagrams. Matching technology nodes and headers use official logos by default. The skill checks the bundled CNCF and vendor catalogs first.
+Diagram Design with official technology logos. Create self-contained HTML and SVG diagrams with bundled templates, export scripts, 236 CNCF SVGs and 18 additional vendor and project assets.
 
-| Submodule | Upstream |
-| --- | --- |
-| `upstream/diagram-design` | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) |
-| `upstream/cncf-artwork` | [cncf/artwork](https://github.com/cncf/artwork) |
+## Install the skill
 
-## Build the custom skill
+Use the Agent Skills CLI to install into a supported agent from your project:
 
 ```sh
-git clone --recurse-submodules https://github.com/newnol/diagram-skills.git
-cd diagram-skills
-python3 build_skill.py ./build/diagram-design
+npx skills add newnol/diagram-skills --skill diagram-design
 ```
 
-The build assembles `SKILL.md`, templates, export scripts, 236 CNCF SVGs, and 18 vendor or project logo assets into `build/diagram-design`. Use that folder with an Agent Skills host. The custom workflow uses `scripts/embed_cncf_icons.py` before preview or export. For technologies outside the bundles, see the [technology icon resolution workflow](custom/skills/diagram-design/references/technology-icons.md).
+## Install in Claude Code
 
-Each submodule is pinned to a specific upstream commit. Diagram Design provides the skill, templates, and export scripts. CNCF Artwork provides project logos. The square color SVGs are typically under `projects/<project>/icon/color/`.
+Run these in a Claude Code session:
 
-The upstream licenses and notices apply to their respective files. Follow the [CNCF brand guidelines](https://www.cncf.io/brand-guidelines/) and the [Linux Foundation trademark usage guidelines](https://www.linuxfoundation.org/trademark-usage/) when using project logos.
+```text
+/plugin marketplace add newnol/diagram-skills
+/plugin install diagram-design@diagram-skills
+```
+
+The marketplace includes the skill and the upstream import, export and profile commands. The skill files are under [skills/diagram-design/](skills/diagram-design/). A normal clone includes the complete skill, with no submodule initialization or build step.
+
+## Use it
+
+Ask your agent to draw a diagram, for example “Draw the flow from a K3s workload through Tetragon and Vector to Loki and Grafana.” The skill selects official logos for matching technologies by default. See the [technology icon reference](skills/diagram-design/references/technology-icons.md) for matching and fallbacks. Python 3 is required to run the packaged helpers. The PNG and PDF helpers additionally use Playwright.
+
+## Upstream sources
+
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design/tree/795eec47fd376e5dda0b9e056a49520060cd2f13) by Cathryn Lavery. The MIT license and third-party notices are included.
+- [CNCF Artwork](https://github.com/cncf/artwork/tree/921aef4681c989a5dc5a026ef3e5ab56169a0820). The project color SVGs are included under `assets/cncf/` inside the skill. The CNCF notice and Linux Foundation trademark terms apply.
+- [Additional icon sources](skills/diagram-design/assets/technology/registry.json). The registry records the upstream source for each bundled asset. Respective brand and trademark terms apply.

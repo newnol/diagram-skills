@@ -1,0 +1,27 @@
+{
+  "name": "diagram-design",
+  "description": "Diagram Design with official CNCF and technology logos, offline SVG/HTML output, and the upstream diagram workflows.",
+  "version": "2.6.184",
+  "author": {
+    "name": "Cathryn Lavery",
+    "url": "https://github.com/cathrynlavery"
+  },
+  "homepage": "https://diagramdesign.dev",
+  "repository": "https://github.com/newnol/diagram-skills",
+  "license": "MIT",
+  "keywords": [
+    "diagrams",
+    "svg",
+    "architecture",
+    "flowchart",
+    "visualization",
+    "editorial",
+    "drawio",
+    "mermaid",
+    "plantuml",
+    "import",
+    "animation",
+    "semantic-patterns",
+    "schedule-network"
+  ]
+}
